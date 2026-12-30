@@ -15,21 +15,6 @@
 		<link rel="stylesheet" href="dist/theme/moon.css">
 
 		<link rel="stylesheet" href="custom.css">
-		<style>
-		    @media screen and (max-width: 500px) and (orientation: portrait) {
-		      .reveal .controls {
-		        display: block !important;
-		        visibility: visible !important;
-		        opacity: 1 !important;
-		      }
-		
-		      /* Ensure the specific right arrow isn't hidden or faded out */
-		      .reveal .controls .navigate-right.enabled {
-		        visibility: visible !important;
-		        opacity: 1 !important;
-		      }
-		    }
-		</style>
 		<!-- Theme used for syntax highlighted code -->
 		<link rel="stylesheet" href="plugin/highlight/monokai.css">
 	</head>
@@ -337,7 +322,7 @@
 			Reveal.initialize({
 				hash: true,
 				fragments: false, //turn off fragments globally
-				controlsLayout: 'edges', //show the control in both landscape and portrait modes
+				//controlsLayout: 'edges',
 				// Disable automatic scroll view on narrow/portrait screens
   				scrollActivationWidth: null,
 				// Learn about plugins: https://revealjs.com/plugins/
