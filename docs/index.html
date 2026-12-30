@@ -15,17 +15,23 @@
 		<link rel="stylesheet" href="dist/theme/moon.css">
 
 		<link rel="stylesheet" href="custom.css">
-
+		<style>
+		    @media screen and (max-width: 500px) and (orientation: portrait) {
+		      .reveal .controls {
+		        display: block !important;
+		        visibility: visible !important;
+		        opacity: 1 !important;
+		      }
+		
+		      /* Ensure the specific right arrow isn't hidden or faded out */
+		      .reveal .controls .navigate-right.enabled {
+		        visibility: visible !important;
+		        opacity: 1 !important;
+		      }
+		    }
+		</style>
 		<!-- Theme used for syntax highlighted code -->
 		<link rel="stylesheet" href="plugin/highlight/monokai.css">
-		<style>
-		/* Force Reveal.js's built-in bouncing arrow to stay visible in portrait mode */
-		@media screen and (max-width: 500px) and (orientation: portrait) {
-			.reveal .controls {
-			display: block !important;
-			}
-		}
-		</style>
 	</head>
 	<body>
 		<div class="reveal">
