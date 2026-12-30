@@ -16,9 +16,12 @@
 
 		<link rel="stylesheet" href="custom.css">
 		<style>
-			:root {
-			  --r-main-font-size: 48px;
-			}
+		/* Applies 48px base font size only on mobile screen widths */
+		    @media screen and (max-width: 768px) {
+		      :root {
+		        --r-main-font-size: 48px;
+		      }
+		    }
 		</style>
 		<!-- Theme used for syntax highlighted code -->
 		<link rel="stylesheet" href="plugin/highlight/monokai.css">
