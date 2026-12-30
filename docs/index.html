@@ -322,7 +322,8 @@
 			// - https://revealjs.com/config/
 			Reveal.initialize({
 				hash: true,
-				fragments: false,
+				fragments: false, //turn off fragments globally
+				controlsLayout: 'edges', //show the control in both landscape and portrait modes
 				// Learn about plugins: https://revealjs.com/plugins/
 				plugins: [ RevealMarkdown, RevealHighlight, RevealNotes ]
 			});
