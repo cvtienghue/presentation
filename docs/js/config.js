@@ -26,8 +26,8 @@ export default {
 	controlsTutorial: true,
 
 	// Determines where controls appear, "edges" or "bottom-right"
-	//controlsLayout: 'bottom-right', 
-	controlsLayout: 'edges',
+	controlsLayout: 'bottom-right', 
+	//controlsLayout: 'edges',
 
 	// Visibility rule for backwards navigation arrows; "faded", "hidden"
 	// or "visible"
@@ -133,8 +133,8 @@ export default {
 	shuffle: false,
 
 	// Turns fragments on and off globally
-	//fragments: true,
-	fragments: false,
+	fragments: true,
+	//fragments: false,
 
 	// Flags whether to include the current fragment in the URL,
 	// so that reloading brings you to the same fragment position
